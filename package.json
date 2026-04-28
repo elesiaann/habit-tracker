@@ -1,0 +1,21 @@
+{
+  "name": "habit-tracker",
+  "version": "1.0.0",
+  "description": "Daily habit streaks with heatmap calendar",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node tests/habits.test.js"
+  },
+  "bin": {
+    "habits": "./index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "lowdb": "^1.0.0"
+  },
+  "keywords": ["habits", "tracker", "streaks", "heatmap"],
+  "author": "",
+  "license": "MIT"
+}
